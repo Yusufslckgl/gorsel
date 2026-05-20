@@ -1,0 +1,13 @@
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\bin\Debug\Görsel Prog Projesi.exe.config
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\bin\Debug\Görsel Prog Projesi.exe
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\bin\Debug\Görsel Prog Projesi.pdb
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel Prog Projesi.csproj.AssemblyReference.cache
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel_Prog_Projesi.Form1.resources
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel_Prog_Projesi.Form2.resources
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel_Prog_Projesi.Form3.resources
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel_Prog_Projesi.Properties.Resources.resources
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel Prog Projesi.csproj.GenerateResource.cache
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel Prog Projesi.csproj.CoreCompileInputs.cache
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel Prog Projesi.exe
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel Prog Projesi.pdb
+C:\Users\yusufselcukoglu\source\repos\berkayinhojr\G-rsel-Prog-Projesi\obj\Debug\Görsel_Prog_Projesi.Form4.resources
